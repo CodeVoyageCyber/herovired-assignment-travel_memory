@@ -142,7 +142,7 @@ The screenshots below are examples from the supplied project materials. AWS cons
 
 ### Cloudflare DNS
 
-![Example Cloudflare DNS configuration](https://github.com/user-attachments/assets/f968503c-8c1c-400c-828e-1ce992bfdb31)
+![Example Cloudflare DNS configuration with the domain label updated](screenshots/cloudflare-dns-vikash.png)
 
 ## Architecture diagram source
 
